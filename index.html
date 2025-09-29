@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Consero — Prediction Markets for Enterprise Decisions</title>
+  <meta name="description" content="Consero turns internal knowledge into calibrated probabilities. AI‑assisted prediction markets for clear, outcome‑driven decisions." />
+  <meta property="og:title" content="Consero — Prediction Markets for Enterprise Decisions" />
+  <meta property="og:description" content="Consero turns internal knowledge into calibrated probabilities. AI‑assisted prediction markets for clear, outcome‑driven decisions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://consero.example" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%C2%B7%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #111111;
+      --radius: 16px;
+      --maxw: 960px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; }
+    a { color: var(--fg); text-decoration: none; border-bottom: 1px solid rgba(0,0,0,0.2); }
+    a:hover { border-bottom-color: var(--fg); }
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+    header { position: sticky; top: 0; backdrop-filter: blur(6px); background: rgba(255,255,255,0.7); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { font-weight: 700; letter-spacing: 0.2px; }
+    .nav a { margin-left: 18px; border: none; }
+
+    .hero { padding: 72px 0 48px; border-bottom: 1px solid var(--line); }
+    .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--muted); }
+    h1 { font-size: clamp(28px, 5vw, 48px); line-height: 1.15; margin: 8px 0 16px; }
+    .lead { font-size: clamp(16px, 2.5vw, 20px); color: #1f2937; max-width: 46ch; }
+    .cta { display: inline-flex; gap: 10px; align-items: center; margin-top: 24px; }
+    .btn { display: inline-block; padding: 10px 16px; border: 1px solid var(--fg); border-radius: 999px; font-weight: 600; }
+    .btn.filled { background: var(--fg); color: #fff; }
+
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: clamp(22px, 4vw, 32px); margin: 0 0 8px; }
+    p { margin: 10px 0; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+    .muted { color: var(--muted); }
+
+    @media (min-width: 820px) {
+      .grid.two { grid-template-columns: repeat(2, 1fr); }
+      .grid.three { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    footer { padding: 28px 0; color: var(--muted); }
+    .small { font-size: 14px; }
+    ul { padding-left: 18px; margin: 8px 0; }
+    li { margin: 6px 0; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">consero</div>
+      <nav class="links">
+        <a href="#what">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#why-now">Why now</a>
+        <a href="#use-cases">Use cases</a>
+        <a href="#team">Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Prediction markets for enterprise</div>
+      <h1>Turn internal knowledge into clear odds.</h1>
+      <p class="lead">We're building Consero to make prediction markets a real decision layer inside companies. Leaders decide what to care about, employees and AI trade on outcomes, and the market gives one number: the odds.</p>
+      <div class="cta">
+        <a class="btn filled" href="#what">Learn more</a>
+        <a class="btn" href="#why-now">Why now</a>
+      </div>
+    </section>
+
+    <section id="what">
+      <h2>What we're building</h2>
+      <p>Prediction markets work. They are simple markets where people trade shares in outcomes, and the prices become probabilities. Google ran them twice and showed employees were often better forecasters than management on things like inflation, product launches, and hiring deadlines.</p>
+      <p>The problem wasn't accuracy — it was adoption. Managers resisted because markets cut through politics, regulators treated them like gambling, and there wasn't a good way to turn noisy trading into useful information.</p>
+      <p>Our approach is to fit markets into how companies actually make decisions. That means secure access, Slack and BI integrations, audit trails, and AI assistance that summarizes signals instead of drowning managers in charts. We aren't trying to create a casino — we're creating a tool for truth.</p>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <div class="grid two">
+        <div>
+          <ol>
+            <li><strong>Ask a measurable question.</strong> e.g., “Ship Alpha by Jun 30?”</li>
+            <li><strong>Invite the crowd.</strong> Employees (and bots) buy/sell Yes/No shares.</li>
+            <li><strong>AI assists.</strong> Flags base rate drift, whale risk, and summarizes rationales.</li>
+            <li><strong>Act on the odds.</strong> Route alerts into Slack/Email/BI; auto‑generate decision memos.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <div class="mono">Example feed</div>
+          <ul>
+            <li>Ship Alpha by Jun 30 &mdash; <strong>62%</strong> (‑3%) &middot; <span class="muted">Risk: data dependency</span></li>
+            <li>Competitor Y launch by Q1 &mdash; <strong>74%</strong> (+5%) &middot; <span class="muted">Source: filings</span></li>
+            <li>Q4 GPU supply risk &mdash; <strong>28%</strong> (=) &middot; <span class="muted">Base rate check</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-now">
+      <h2>Why now</h2>
+      <p>That's different today. Regulation is clearer — Kalshi now operates legally in the U.S. Enterprises are used to buying SaaS tools for decision support. And LLMs can take raw trading data and produce calibrated probabilities and plain-English explanations that executives can act on.</p>
+      <p>What used to be a toy or a research experiment can now be delivered as clean enterprise software. Executives don't have to rely on gut feel or politics; they can see the true likelihood of their plans succeeding, with context and reasoning attached.</p>
+    </section>
+
+    <section id="use-cases">
+      <h2>Use cases</h2>
+      <div class="grid three">
+        <div class="card">
+          <strong>Product & delivery</strong>
+          <ul>
+            <li>Will Feature X ship by date?</li>
+            <li>Which dependency is the blocker?</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Finance & planning</strong>
+          <ul>
+            <li>Revenue range this quarter?</li>
+            <li>Unit cost under target?</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Strategy & external</strong>
+          <ul>
+            <li>Competitor launch timing</li>
+            <li>Regulatory milestones</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="team">
+      <h2>Who we are</h2>
+      <p>Our team is two cousins, Byren and Berit Cheema. We've been building together for over four years, shipping products quickly and learning what it takes to turn complex ideas into tools people actually use. We believe enterprises are ready for futarchy in practice, even if they never hear the word.</p>
+    </section>
+
+
+    <section id="mini-blog">
+      <h2>Notes</h2>
+      <div class="grid two">
+        <article class="card">
+          <strong>Markets beat meetings</strong>
+          <p>We replaced weekly status debates with one market per milestone. The price told us when to intervene.</p>
+        </article>
+        <article class="card">
+          <strong>Enterprise futarchy (without the word)</strong>
+          <p>Leaders pick goals. Markets estimate odds. AI explains the gap. Simple.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container small">
+      <div>© <span id="y"></span> Consero. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // set year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
